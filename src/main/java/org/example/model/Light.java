@@ -1,17 +1,20 @@
 package org.example.model;
 
-public class Light {
-    private boolean on;
+/** Свет в гараже. */
+public class Light extends Device {
 
-    public void on() {
-        on = true;
+    @Override
+    public String getName() {
+        return "Свет";
     }
 
-    public void off() {
-        on = false;
+    @Override
+    protected String getActiveText() {
+        return "горит";
     }
 
-    public boolean isOn() {
-        return on;
+    @Override
+    protected String getInactiveText() {
+        return "выключен";
     }
 }

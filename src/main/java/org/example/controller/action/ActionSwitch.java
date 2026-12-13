@@ -2,16 +2,20 @@ package org.example.controller.action;
 
 import org.example.model.Garage;
 
-public class ActionSwitch implements Action {
-    private final Garage garage;
+/** Кнопка «swich»: открывает/закрывает ворота. Закрыли — свет гаснет, открыли — свет загорается. */
+public class ActionSwitch extends Action {
 
     public ActionSwitch(Garage garage) {
-        this.garage = garage;
+        super(garage);
     }
 
     @Override
     public void execute() {
-        Action action = garage.getGate().isOpen() ? new ActionOff(garage) : new ActionOn(garage);
-        action.execute();
+        garage.getGate().toggle();
+        if (garage.getGate().isActive()) {
+            garage.getLight().activate();
+        } else {
+            garage.getLight().deactivate();
+        }
     }
 }

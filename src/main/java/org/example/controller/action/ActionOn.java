@@ -2,16 +2,15 @@ package org.example.controller.action;
 
 import org.example.model.Garage;
 
-public class ActionOn implements Action {
-    private final Garage garage;
+/** Кнопка «on»: включает свет. */
+public class ActionOn extends Action {
 
     public ActionOn(Garage garage) {
-        this.garage = garage;
+        super(garage);
     }
 
     @Override
     public void execute() {
-        garage.getGate().open();
-        garage.getLight().on();
+        garage.getLight().activate();
     }
 }

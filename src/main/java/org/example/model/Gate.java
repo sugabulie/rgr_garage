@@ -1,17 +1,20 @@
 package org.example.model;
 
-public class Gate {
-    private boolean open;
+/** Ворота гаража. */
+public class Gate extends Device {
 
-    public void open() {
-        open = true;
+    @Override
+    public String getName() {
+        return "Ворота";
     }
 
-    public void close() {
-        open = false;
+    @Override
+    protected String getActiveText() {
+        return "открыты";
     }
 
-    public boolean isOpen() {
-        return open;
+    @Override
+    protected String getInactiveText() {
+        return "закрыты";
     }
 }
