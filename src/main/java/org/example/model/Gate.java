@@ -1,6 +1,5 @@
 package org.example.model;
 
-/** Ворота гаража. */
 public class Gate extends Device {
 
     @Override
@@ -10,11 +9,11 @@ public class Gate extends Device {
 
     @Override
     protected String getActiveText() {
-        return "открыты";
+        return "Открыты";
     }
 
     @Override
     protected String getInactiveText() {
-        return "закрыты";
+        return "Закрыты";
     }
 }

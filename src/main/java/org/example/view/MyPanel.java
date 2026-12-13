@@ -14,11 +14,10 @@ import java.awt.event.ActionListener;
 import java.util.List;
 
 public class MyPanel extends JPanel {
-    private static final Color BG = new Color(30, 30, 34);
+    private static final Color BG = new Color(255,255,255);
     private static final Color OFF_COLOR = new Color(70, 70, 75);
     private static final Color TITLE_COLOR = new Color(220, 220, 225);
     private static final Color OFF_TEXT = new Color(130, 130, 138);
-    /** Цвета индикаторов по порядку устройств в гараже (свет, ворота). */
     private static final Color[] DEVICE_COLORS = {
             new Color(255, 205, 70), new Color(90, 200, 120)
     };
@@ -85,7 +84,6 @@ public class MyPanel extends JPanel {
         return button;
     }
 
-    /** Выполняет команду и подсвечивает нажатую кнопку пульта. */
     private void press(Action action, JButton pressed) {
         controller.executeCommand(action);
         repaint();
@@ -119,10 +117,6 @@ public class MyPanel extends JPanel {
         int d = 64;
         int x = cx - d / 2;
 
-        if (state) {
-            g.setColor(new Color(colorOn.getRed(), colorOn.getGreen(), colorOn.getBlue(), 60));
-            g.fillOval(x - 10, y - 10, d + 20, d + 20);
-        }
         g.setColor(state ? colorOn : OFF_COLOR);
         g.fillOval(x, y, d, d);
 

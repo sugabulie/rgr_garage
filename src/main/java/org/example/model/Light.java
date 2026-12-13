@@ -1,6 +1,5 @@
 package org.example.model;
 
-/** Свет в гараже. */
 public class Light extends Device {
 
     @Override
@@ -10,11 +9,11 @@ public class Light extends Device {
 
     @Override
     protected String getActiveText() {
-        return "горит";
+        return "Горит";
     }
 
     @Override
     protected String getInactiveText() {
-        return "выключен";
+        return "Выключен";
     }
 }

@@ -2,7 +2,6 @@ package org.example.controller.action;
 
 import org.example.model.Garage;
 
-/** Кнопка «swich»: открывает/закрывает ворота. Закрыли — свет гаснет, открыли — свет загорается. */
 public class ActionSwitch extends Action {
 
     public ActionSwitch(Garage garage) {
