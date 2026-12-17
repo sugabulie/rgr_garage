@@ -10,11 +10,6 @@ public class ActionSwitch extends Action {
 
     @Override
     public void execute() {
-        garage.getGate().toggle();
-        if (garage.getGate().isActive()) {
-            garage.getLight().activate();
-        } else {
-            garage.getLight().deactivate();
-        }
+        garage.switchActiveDevice();
     }
 }

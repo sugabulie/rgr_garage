@@ -10,6 +10,6 @@ public class ActionOff extends Action {
 
     @Override
     public void execute() {
-        garage.getLight().deactivate();
+        garage.getActiveDevice().deactivate();
     }
 }

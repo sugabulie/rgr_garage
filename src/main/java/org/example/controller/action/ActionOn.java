@@ -10,6 +10,6 @@ public class ActionOn extends Action {
 
     @Override
     public void execute() {
-        garage.getLight().activate();
+        garage.getActiveDevice().activate();
     }
 }

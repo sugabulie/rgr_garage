@@ -1,5 +1,8 @@
 package org.example.model;
 
+import lombok.Getter;
+
+@Getter
 public abstract class Device {
     private boolean active;
 
@@ -9,10 +12,6 @@ public abstract class Device {
 
     public void deactivate() {
         active = false;
-    }
-
-    public boolean isActive() {
-        return active;
     }
 
     public void toggle() {
